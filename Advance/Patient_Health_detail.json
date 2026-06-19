@@ -1,0 +1,37 @@
+[
+    {
+        "Name": "Ali Khan",
+        "Age": "25",
+        "Gender": "Male",
+        "Disease": "Diabetes",
+        "Test Result": "140"
+    },
+    {
+        "Name": "Sara Ahmed",
+        "Age": "32",
+        "Gender": "Female",
+        "Disease": "Hypertension",
+        "Test Result": "130"
+    },
+    {
+        "Name": "John Doe",
+        "Age": "42",
+        "Gender": "Male",
+        "Disease": "Heart Disease",
+        "Test Result": "180"
+    },
+    {
+        "Name": "Amina Bibi",
+        "Age": "60",
+        "Gender": "Female",
+        "Disease": "Diabetes",
+        "Test Result": "160"
+    },
+    {
+        "Name": "Asad Malik",
+        "Age": "18",
+        "Gender": "Male",
+        "Disease": "None",
+        "Test Result": "110"
+    }
+]
