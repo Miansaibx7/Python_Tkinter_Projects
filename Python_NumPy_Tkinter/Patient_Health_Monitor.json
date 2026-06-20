@@ -1,0 +1,34 @@
+{
+    "Sarah": {
+        "Age": 16,
+        "Height": 1.75,
+        "Weight": 72.0,
+        "BMI": 23.51,
+        "Age Group": "Child",
+        "Heart Risk": "Low"
+    },
+    "Ahmed": {
+        "Age": 25,
+        "Height": 1.75,
+        "Weight": 72.0,
+        "BMI": 23.51,
+        "Age Group": "Adult",
+        "Heart Risk": "Low"
+    },
+    "Mr.khan": {
+        "Age": 67,
+        "Height": 1.68,
+        "Weight": 80.0,
+        "BMI": 28.34,
+        "Age Group": "Senior",
+        "Heart Risk": "Moderate"
+    },
+    "Ali Khan": {
+        "Age": 19,
+        "Height": 1.45,
+        "Weight": 55.0,
+        "BMI": 26.16,
+        "Age Group": "Adult",
+        "Heart Risk": "Low"
+    }
+}
