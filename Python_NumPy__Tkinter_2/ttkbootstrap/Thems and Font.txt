@@ -1,0 +1,42 @@
+Popular Themes You Can Try
+"cosmo"
+
+"flatly"
+
+"darkly"
+
+"superhero"
+
+"solar"
+
+"journal"
+
+"minty"
+
+"morph"
+
+"pulse"
+
+
+✅ Standard & Safe Fonts (Work on most systems)
+Font Name	Style
+Arial	Clean, professional
+Helvetica	Similar to Arial, Mac-safe
+Times New Roman	Classic serif font
+Courier New	Monospace (coding look)
+Verdana	Wide and readable
+Tahoma	Clean, small spacing
+Trebuchet MS	Slightly stylized sans-serif
+Comic Sans MS	Informal & playful
+Georgia	Serif, modern looking
+Lucida Console	Monospace, technical
+
+🌐 Modern-Looking Fonts (May Require Installation)
+Font Name	Style
+Roboto	Modern, clean (Google)
+Open Sans	Web-friendly, elegant
+Lato	Stylish sans-serif
+Poppins	Rounded, geometric
+Fira Code	Monospace with ligatures
+Ubuntu	Linux-style font
+Noto Sans
